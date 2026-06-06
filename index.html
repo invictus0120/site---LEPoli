@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site da Liga</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header-section">
+        <img src="logo_site.png" alt="Logo da Liga" class="logo">
+        <div class="header-text">
+            <h1>LEPoli</h1>
+            <p>Liga de Empreendedorismo da Escola Politécnica</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="intro-text">
+                <h2>Fomentamos o ambiente empreendedor universitário</h2>
+                <p>Conectamos alunos da Escola Politécnica ao mercado de trabalho e ao ecossistema de inovação, desenvolvendo projetos inovadores para a sociedade.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="more-text">
+                <h2>Quem Somos </h2>
+                <p>A LEPoli é uma comunidade de estudantes apaixonados por inovação, empreendedorismo e impacto. Fomentamos o protagonismo universitário com conexões e prática. Aqui, o objetivo é claro: tirar ideias do papel e colocar na realidade.</p>
+            </div>
+
+            <div class="slider-window">
+                <div class="slider-track" id="track">
+                    <section class="slide" id="slide-mvv">
+                        <h2>M.V.V</h2>
+                        <p> Toda grande empresa precisa de um M.V.V, pois sem um norte claro, a execução não tem direção.</p>
+                    </section>
+                    <section class="slide" id="slide-missao">
+                        <h2>MISSÃO</h2>
+                        <p>Fomentar o ecossitema empreendedor universitário.</p>
+                    </section>
+                    <section class="slide" id="slide-visao">
+                        <h2>VISÃO</h2>
+                        <p>Ser a principal referência de empreendedorismo no Brasil, formando líderes e startups de alto impacto.</p>
+                    </section>
+                    <section class="slide" id="slide-valores">
+                        <h2>VALORES</h2>
+                        <p>Amizade; Mente Aberta; Sentimento de dono; Foco no resultado; No bullshit; Sonho grande.</p>
+                    </section>
+                </div>
+
+                <div class="controls">
+                    <button onclick="slidePrev()">&#10094;</button>
+                    <button onclick="slideNext()">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="teams-section">
+            
+            <div class="culture-header">
+                <span class="subtitle">ORGANIZAÇÃO</span>
+                <h2>Quem Faz Acontecer</h2>
+            </div>
+
+            <div class="cards-container" style="margin-bottom: 60px; max-width: 800px;">
+                <div class="card" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner card-presidencia">
+                        <div class="card-front">
+                            <div class="icon">🏛️</div>
+                            <h3>Presidência</h3>
+                            <p>Responsável pela estratégia geral e representação institucional da Liga.</p>
+                            <span class="click-hint">↺ Clique para ver</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="icon">👤</div>
+                            <h3>Presidente</h3>
+                            <p>Nome do Presidente<br><em>Engenharia ...</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner card-vice">
+                        <div class="card-front">
+                            <div class="icon">⚙️</div>
+                            <h3>Vice-Presidência</h3>
+                            <p>Garante a execução interna e a integração entre as áreas operacionais.</p>
+                            <span class="click-hint">↺ Clique para ver</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="icon">👤</div>
+                            <h3>Vice-Presidente</h3>
+                            <p>Nome do Vice<br><em>Engenharia ...</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="culture-header" style="margin-bottom: 40px;">
+                <h2>Nossos Times</h2>
+            </div>
+
+            <div class="cards-container">
+                <div class="card" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner card-comunicacao">
+                        <div class="card-front">
+                            <div class="icon">📢</div>
+                            <h3>Comunicação</h3>
+                            <p>Responsável pela imagem da Liga e atração de novos talentos.</p>
+                            <span class="click-hint">↺ Clique para ver</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="icon">👤</div>
+                            <h3>Diretor(a)</h3>
+                            <p>Nome do Responsável<br><em>Engenharia de Produção</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner card-aceleracao">
+                        <div class="card-front">
+                            <div class="icon">🚀</div>
+                            <h3>Aceleração</h3>
+                            <p>Focado no desenvolvimento de startups e mentoria de projetos.</p>
+                            <span class="click-hint">↺ Clique para ver</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="icon">👤</div>
+                            <h3>Diretor(a)</h3>
+                            <p>Nome do Responsável<br><em>Engenharia Elétrica</em></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner card-eventos">
+                        <div class="card-front">
+                            <div class="icon">📅</div>
+                            <h3>Eventos</h3>
+                            <p>Planeja iniciativas como o Founder's Talk e workshops.</p>
+                            <span class="click-hint">↺ Clique para ver</span>
+                        </div>
+                        <div class="card-back">
+                            <div class="icon">👤</div>
+                            <h3>Diretor(a)</h3>
+                            <p>Nome do Responsável<br><em>Engenharia Mecânica</em></p>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+            
+        </section>
+
+        <section class="projects-section">
+            <div class="culture-header">
+                <span class="subtitle" style="border-color: #ffffff; color: #ffffff;">NA PRÁTICA</span>
+                <h2 style="color: #ffffff;">Nossas Iniciativas</h2>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card box-large" id="proj-garagem">
+                    <div class="bento-content">
+                        <h3>Garagem de Startups</h3>
+                        <p>O laboratório onde ideias saem do papel com mentoria e infraestrutura.</p>
+                    </div>
+                </div>
+
+                <div class="bento-card box-wide" id="proj-founders">
+                    <div class="bento-content">
+                        <h3>Founder's Talk</h3>
+                        <p>Conectamos alunos a grandes líderes do ecossistema de inovação.</p>
+                    </div>
+                </div>
+
+                <div class="bento-card" id="proj-onboarding">
+                    <div class="bento-content">
+                        <h3>Onboarding</h3>
+                        <p>Treinamento intensivo para novos membros da Liga.</p>
+                    </div>
+                </div>
+
+                <div class="bento-card" id="proj-estagios">
+                    <div class="bento-content">
+                        <h3>Programa de Estágios</h3>
+                        <p>Oportunidades exclusivas para membros.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="partners-section">
+            
+            <div class="partners-slider">
+                <div class="partners-track">
+                    <img src="logo-visagio.png" alt="Visagio">
+                    <img src="logo-accenture.png" alt="Accenture">
+                    <img src="logo-safra.png" alt="Safra">
+                    <img src="logo-bain.png" alt="Bain & Company">
+                    <img src="logo-bcg.png" alt="BCG">
+                    
+                    <img src="logo-visagio.png" alt="Visagio">
+                    <img src="logo-accenture.png" alt="Accenture">
+                    <img src="logo-safra.png" alt="Safra">
+                    <img src="logo-bain.png" alt="Bain & Company">
+                    <img src="logo-bcg.png" alt="BCG">
+                </div>
+            </div>
+
+        </section>
+
+<footer class="footer-section">
+        <div class="footer-container">
+            
+            <div class="footer-logos">
+                <img src="logo_site.png" alt="Logo LEPoli" class="footer-img">
+                <img src="logo_poli.png" alt="Logo Poli USP" class="footer-img">
+                <img src="logo_usp.png" alt="Logo USP" class="footer-img">
+            </div>
+
+            <div class="footer-contacts">
+                <h2>Nossos Contatos</h2>
+                <p><i class="fab fa-linkedin"></i> Linkedin: ------------</p>
+                <p><i class="fab fa-instagram"></i> Instagram: @lepoliusp</p>
+                <p><i class="fas fa-envelope"></i> E-mail: lepoliusp@gmail.com</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

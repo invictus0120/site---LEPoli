@@ -1,0 +1,6 @@
+# Configurações do VS Code
+.vscode/
+
+# Arquivos de sistema (macOS/Windows)
+.DS_Store
+Thumbs.db
